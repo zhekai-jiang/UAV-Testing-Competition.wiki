@@ -1,5 +1,7 @@
 Welcome to the UAV-Testing-Competition wiki!
 
+`cd` into `snippets`
+
 Build:
 
 ```

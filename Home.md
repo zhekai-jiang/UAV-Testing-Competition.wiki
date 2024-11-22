@@ -34,11 +34,11 @@ python3 mhs_generator.py
 or
 
 ```
-aerialist exec --test case_studies/mission1.yaml
-```
-
-or
-
-```
 python3 cli.py generate case_studies/mission1.yaml 2
+```
+
+or (only if the test case is already defined in a yaml file)
+
+```
+aerialist exec --test case_studies/mission1.yaml
 ```

@@ -1,6 +1,4 @@
-Welcome to the UAV-Testing-Competition wiki!
-
-`cd` into `snippets`
+First `cd` into `snippets`
 
 Build:
 
@@ -28,16 +26,16 @@ docker attach uav
 To execute
 
 ```
-python3 mhs_generator.py
+SIMULATION_TIMEOUT=500 python3 mhs_generator.py
 ```
 
 or
 
 ```
-python3 cli.py generate case_studies/mission1.yaml 2
+SIMULATION_TIMEOUT=500 python3 cli.py generate case_studies/<yaml file, e.g., mission1.yaml> <budget>
 ```
 
-or (only if the test case is already defined in a yaml file)
+or (only if the full test case is already defined in a yaml file)
 
 ```
 aerialist exec --test case_studies/mission1.yaml
